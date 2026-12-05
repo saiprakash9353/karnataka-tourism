@@ -1,0 +1,21 @@
+node_modules/
+.next/
+.pgdata/
+storage/uploads/
+.env
+*.log
+
+# Environment secrets
+.env*
+!.env.example
+
+# All local database folders and backups
+.pgdata*/
+
+# Temporary diagnostic scripts
+test-*.mjs
+check-tables.mjs
+count-data.mjs
+
+# TypeScript build cache
+*.tsbuildinfo
